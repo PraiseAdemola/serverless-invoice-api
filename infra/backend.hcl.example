@@ -1,0 +1,5 @@
+bucket         = "praise-tfstate-CHANGE-ME-123456"
+key            = "serverless-invoice-api/dev.tfstate"
+region         = "eu-west-1"
+dynamodb_table = "terraform-locks"
+encrypt        = true
