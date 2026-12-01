@@ -1,4 +1,3 @@
-# serverless-invoice-api
 # Serverless Invoice API
 
 A Python REST API for creating, listing and approving invoices, built on AWS serverless
