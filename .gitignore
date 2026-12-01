@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+infra/.terraform/
+infra/build/
+infra/backend.hcl
+*.tfstate
+*.tfstate.*
+*.tfvars
