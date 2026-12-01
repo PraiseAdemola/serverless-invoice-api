@@ -3,8 +3,6 @@
 A Python REST API for creating, listing and approving invoices, built on AWS serverless
 services and deployed entirely through infrastructure as code and CI/CD.
 
-**Status:** In progress — see the [roadmap](#roadmap).
-
 ## Architecture
 
 ```mermaid
